@@ -27,7 +27,7 @@ ChartJS.register(
   Legend
 );
 
-const BACKEND_URL = "https://your-backend-name.onrender.com";
+const BACKEND_URL = "https://parksmart-4wa4.onrender.com";
 
 const API = `${BACKEND_URL}/api/parking/latest`;
 const HISTORY_API = `${BACKEND_URL}/api/parking/history`;
