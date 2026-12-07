@@ -27,10 +27,12 @@ ChartJS.register(
   Legend
 );
 
-const API = "http://localhost:5000/api/parking/latest";
-const HISTORY_API = "http://localhost:5000/api/parking/history";
-const SENSOR_API = "http://localhost:5000/api/sensors/latest";
-const REPORT_API = "http://localhost:5000/api/parking/report";
+const BACKEND_URL = "https://your-backend-name.onrender.com";
+
+const API = `${BACKEND_URL}/api/parking/latest`;
+const HISTORY_API = `${BACKEND_URL}/api/parking/history`;
+const SENSOR_API = `${BACKEND_URL}/api/sensors/latest`;
+const REPORT_API = `${BACKEND_URL}/api/parking/report`;
 
 function App() {
   const [parking, setParking] = useState(null);
