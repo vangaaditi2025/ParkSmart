@@ -1,12 +1,5 @@
 # 🚗 ParkSmart – Smart Parking Assistance and Cloud Slot Monitoring System
 
-<p align="center">
-  ![IoT](https://img.shields.io/badge/IoT-Smart%20Parking-blue?style=for-the-badge)
-  ![ESP32](https://img.shields.io/badge/ESP32-Hardware-black?style=for-the-badge&logo=espressif)
-  ![React](https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge&logo=react)
-  ![Node.js](https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=nodedotjs)
-</p>
-
 **An IoT-based smart parking solution that enables real-time vehicle detection, cloud-based parking monitoring, and intelligent parking analytics.**
 
 ---
